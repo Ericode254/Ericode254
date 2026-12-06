@@ -20,11 +20,7 @@
 
 ## About Me
 
-- **Web Developer** building with modern stacks (React, Tailwind CSS, Node.js)
--  **Linux User** (mostly Arch Linux 🏴‍☠️) customizing my workflow
--  **Linux Admin** configure the linux system and linux servers.
--  **Neovim Tweaker** – building configs and exploring the terminal world
--  Currently exploring **AI integration**, **CLI tools in Go**, and **low-level programming**
+- I like building things close to the system: CLI tools, scripts, and the occasional low-level experiment. Currently digging into Rust and C.
 
 ---
 
