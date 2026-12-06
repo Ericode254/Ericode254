@@ -5,10 +5,6 @@
 <h1 align="center">Hey there! 👋 I'm Erick</h1>
 
 <p align="center">
-  Linux Enthusiast •  Web Developer •  Neovim Fan
-</p>
-
-<p align="center">
   <a href="https://github.com/Ericode254">
     <img src="https://komarev.com/ghpvc/?username=Ericode254&style=flat-square&color=orange" alt="Profile views" />
   </a>
