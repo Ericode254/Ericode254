@@ -20,6 +20,6 @@ Currently digging into <b>Rust</b> and <b>C</b>.
 <h2 align="center">Quote of the Day</h2>
 
 <p align="center">
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox" alt="Quote of the day"/>
 </p>
 
