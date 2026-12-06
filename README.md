@@ -15,10 +15,16 @@ Currently digging into <b>Rust</b> and <b>C</b>.
 
 <h2 align="center">Projects</h2>
 
-<p align="center">
-  <a href="https://github.com/Ericode254/dotfiles"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ericode254&repo=dotfiles&theme=gruvbox&hide_border=true"/></a>
-  <a href="https://github.com/Ericode254/PasswordManager"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ericode254&repo=PasswordManager&theme=gruvbox&hide_border=true"/></a>
-</p>
+<div align="center">
+
+| Project | What it does | Stack |
+|:--|:--|:--:|
+| [**PasswordManager**](https://github.com/Ericode254/PasswordManager) | Your own locally hosted password manager | Rust |
+| [**Toney**](https://github.com/Ericode254/Toney) | Fast, lightweight terminal note-taking app | Go |
+| [**Arch-Hyprland**](https://github.com/Ericode254/Arch-Hyprland) | Automated Hyprland install on Arch-based distros | Bash |
+| [**PyDown**](https://github.com/Ericode254/PyDown) | Script for downloading YouTube videos | Python |
+
+</div>
 
 <h2 align="center">Let's Connect</h2>
 
