@@ -29,7 +29,7 @@ Currently digging into <b>Rust</b> and <b>C</b>.
 
 <h2 align="center">Let's Connect</h2>
 
-<p align="center"><a href="https://ericobackend.netlify.app"><img src="https://img.shields.io/badge/Portfolio-282828?style=for-the-badge&logo=netlify&logoColor=fabd2f"/></a> <a href="https://x.com/erick_jillo"><img src="https://img.shields.io/badge/X-282828?style=for-the-badge&logo=x&logoColor=ebdbb2"/></a> <a href="mailto:jilloerick6@gmail.com"><img src="https://img.shields.io/badge/Email-282828?style=for-the-badge&logo=gmail&logoColor=fb4934"/></a></p>
+<p align="center"><a href="https://erickjillo.ardena.co.ke"><img src="https://img.shields.io/badge/Portfolio-282828?style=for-the-badge&logo=netlify&logoColor=fabd2f"/></a> <a href="https://x.com/erick_jillo"><img src="https://img.shields.io/badge/X-282828?style=for-the-badge&logo=x&logoColor=ebdbb2"/></a> <a href="mailto:jilloerick6@gmail.com"><img src="https://img.shields.io/badge/Email-282828?style=for-the-badge&logo=gmail&logoColor=fb4934"/></a></p>
 
 ---
 <h2 align="center">Quote of the Day</h2>
