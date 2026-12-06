@@ -21,7 +21,7 @@ Currently digging into <b>Rust</b> and <b>C</b>.
 |:--|:--|:--:|
 | [**PasswordManager**](https://github.com/Ericode254/PasswordManager) | Your own locally hosted password manager | Rust |
 | [**Toney**](https://github.com/Ericode254/Toney) | Fast, lightweight terminal note-taking app | Go |
-| [**Arch-Hyprland**](https://github.com/Ericode254/Arch-Hyprland) | Automated Hyprland install on Arch-based distros | Bash |
+| [**Bash Scripts**](https://github.com/Ericode254/BashScripts) | Bash scripts to automate tasks  | Bash |
 | [**PyDown**](https://github.com/Ericode254/PyDown) | Script for downloading YouTube videos | Python |
 
 </div>
