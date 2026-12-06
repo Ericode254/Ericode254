@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Erick: Arch Linux & Neovim developer" width="80%">
+  <img src="./banner.svg" alt="Erick: Arch Linux & Neovim developer" width="50%">
 </p>
 
 <h1 align="center">Hey there! 👋 I'm Erick.</h1>
