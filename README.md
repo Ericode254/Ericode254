@@ -4,18 +4,7 @@
 
 <h1 align="center">Hey there! 👋 I'm Erick.</h1>
 
-<p align="center">
-  <a href="https://github.com/Ericode254">
-    <img src="https://komarev.com/ghpvc/?username=Ericode254&style=flat-square&color=orange" alt="Profile views" />
-  </a>
-  <a href="https://github.com/Ericode254?tab=repositories">
-    <img src="https://img.shields.io/github/languages/top/Ericode254/yourrepo?style=flat-square&color=yellow" alt="Top language" />
-  </a>
-  <a href="https://twitter.com/@erick_jillo">
-    <img src="https://img.shields.io/twitter/follow/erick_jillo?style=social" alt="Twitter Follow" />
-  </a>
-</p>
-
+<p align="center"><a href="https://erickjillo.ardena.co.ke"><img src="https://img.shields.io/badge/Portfolio-282828?style=for-the-badge&logo=netlify&logoColor=fabd2f"/></a><a href="https://x.com/erick_jillo"><img src="https://img.shields.io/badge/X-282828?style=for-the-badge&logo=x&logoColor=ebdbb2"/></a><a href="mailto:jilloerick6@gmail.com"><img src="https://img.shields.io/badge/Email-282828?style=for-the-badge&logo=gmail&logoColor=fb4934"/></a></p>
 
 <h2 align="center">About Me</h2>
 
@@ -23,7 +12,6 @@
 I like building things close to the system: CLI tools, scripts, and the occasional low-level experiment.<br>
 Currently digging into <b>Rust</b> and <b>C</b>.
 </p>
-
 
 <h2 align="center">Let's Connect</h2>
 
