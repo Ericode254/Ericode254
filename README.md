@@ -2,7 +2,7 @@
   <img src="./banner.svg" alt="Erick: Arch Linux & Neovim developer" width="100%">
 </p>
 
-<h1 align="center">Hey there! 👋 I'm Erick</h1>
+<h1 align="center">Hey there! 👋 I'm Erick.</h1>
 
 <p align="center">
   <a href="https://github.com/Ericode254">
