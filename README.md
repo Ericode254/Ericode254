@@ -20,7 +20,6 @@ Currently digging into <b>Rust</b> and <b>C</b>.
 | Project | What it does | Stack |
 |:--|:--|:--:|
 | [**PasswordManager**](https://github.com/Ericode254/PasswordManager) | Your own locally hosted password manager | Rust |
-| [**Toney**](https://github.com/Ericode254/Toney) | Fast, lightweight terminal note-taking app | Go |
 | [**Bash Scripts**](https://github.com/Ericode254/BashScripts) | Bash scripts to automate tasks  | Bash |
 | [**PyDown**](https://github.com/Ericode254/PyDown) | Script for downloading YouTube videos | Python |
 
